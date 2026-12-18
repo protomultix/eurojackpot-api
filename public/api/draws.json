@@ -1,12 +1,28 @@
 {
   "source_name": "LOTTO Bayern Eurojackpot Archiv",
   "source_url": "https://www.lotto-bayern.de/static/gamebroker_2/de/download_files/archiv_eurojackpot.zip",
-  "generated_at": "2026-12-16T09:17:38+00:00",
+  "generated_at": "2026-12-18T23:50:16+00:00",
   "start_date": "2022-03-25",
-  "total_draws": 494,
-  "latest_date": "2026-12-15",
+  "total_draws": 495,
+  "latest_date": "2026-12-18",
   "disclaimer": "Alle Angaben ohne Gewähr. This static API is not affiliated with LOTTO Bayern.",
   "draws": [
+    {
+      "date": "2026-12-18",
+      "date_de": "18.12.2026",
+      "weekday": "Friday",
+      "main_numbers": [
+        2,
+        46,
+        17,
+        26,
+        40
+      ],
+      "euro_numbers": [
+        4,
+        6
+      ]
+    },
     {
       "date": "2026-12-15",
       "date_de": "15.12.2026",
