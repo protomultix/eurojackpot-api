@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-25",
-  "date_de": "25.12.2026",
-  "weekday": "Friday",
+  "date": "2026-12-29",
+  "date_de": "29.12.2026",
+  "weekday": "Tuesday",
   "main_numbers": [
-    44,
-    34,
-    49,
-    29,
-    8
+    21,
+    7,
+    35,
+    47,
+    6
   ],
   "euro_numbers": [
-    6,
-    2
+    4,
+    12
   ]
 }
