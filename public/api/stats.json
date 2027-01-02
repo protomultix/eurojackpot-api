@@ -1,14 +1,14 @@
 {
   "source_name": "LOTTO Bayern Eurojackpot Archiv",
   "source_url": "https://www.lotto-bayern.de/static/gamebroker_2/de/download_files/archiv_eurojackpot.zip",
-  "generated_at": "2026-12-30T01:28:44+00:00",
+  "generated_at": "2027-01-02T01:28:46+00:00",
   "start_date": "2022-03-25",
-  "total_draws": 498,
-  "latest_date": "2026-12-29",
+  "total_draws": 499,
+  "latest_date": "2027-01-01",
   "disclaimer": "Alle Angaben ohne Gewähr. This static API is not affiliated with LOTTO Bayern.",
   "date_range": {
     "from": "2022-03-25",
-    "to": "2026-12-29"
+    "to": "2027-01-01"
   },
   "main_number_frequency": {
     "1": 53,
@@ -21,7 +21,7 @@
     "8": 52,
     "9": 46,
     "10": 45,
-    "11": 63,
+    "11": 64,
     "12": 48,
     "13": 53,
     "14": 48,
@@ -30,11 +30,11 @@
     "17": 67,
     "18": 52,
     "19": 38,
-    "20": 58,
+    "20": 59,
     "21": 60,
     "22": 49,
     "23": 60,
-    "24": 42,
+    "24": 43,
     "25": 36,
     "26": 48,
     "27": 49,
@@ -50,7 +50,7 @@
     "37": 58,
     "38": 42,
     "39": 53,
-    "40": 44,
+    "40": 45,
     "41": 53,
     "42": 46,
     "43": 48,
@@ -59,12 +59,12 @@
     "46": 48,
     "47": 51,
     "48": 43,
-    "49": 45,
+    "49": 46,
     "50": 45
   },
   "euro_number_frequency": {
     "1": 87,
-    "2": 75,
+    "2": 76,
     "3": 95,
     "4": 78,
     "5": 104,
@@ -72,7 +72,7 @@
     "7": 84,
     "8": 73,
     "9": 81,
-    "10": 79,
+    "10": 80,
     "11": 68,
     "12": 90
   },
@@ -84,8 +84,8 @@
     34,
     23,
     30,
-    37,
     20,
+    37,
     45
   ],
   "hot_euro_numbers": [
